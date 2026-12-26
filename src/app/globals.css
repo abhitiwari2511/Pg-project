@@ -1,26 +1,222 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
+  --color-sky-deep: #5ca5e8;
+  --color-sky-mid: #96ccf5;
+  --color-sky-soft: #e6f3fc;
+  --color-cloud: #f5fafe;
+  --color-cloud-card: #ffffff;
+  --color-cloud-line: #d9e8f5;
+  --color-obsidian: #0e1418;
+  --color-slate-muted: #526373;
+  --color-coral: #ee5428;
+  --color-coral-dark: #d6441b;
+  --color-girls: #dc4c73;
+  --color-boys: #1f6fd6;
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-instrument-serif), Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #f5fafe;
+  --foreground: #0e1418;
+}
+
+html {
+  background-color: #f5fafe;
+  color: #0e1418;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5fafe;
+  color: #0e1418;
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Soft sky gradient surface used across hero and themed bands */
+.bg-sky-canvas {
+  background: linear-gradient(
+    180deg,
+    #58a3e6 0%,
+    #8bc5f3 38%,
+    #cbe7fa 76%,
+    #f5fafe 100%
+  );
+}
+
+.bg-sky-wash {
+  background: linear-gradient(
+    180deg,
+    #e8f4fd 0%,
+    #f5fafe 52%,
+    #e9f4fc 100%
+  );
+}
+
+/* Subtle sunlit cloud drift animations */
+@keyframes cloud-drift-slow {
+  0%,
+  100% {
+    transform: translate3d(-1.5%, 0, 0);
+  }
+  50% {
+    transform: translate3d(2%, -1%, 0);
+  }
+}
+
+@keyframes cloud-drift-reverse {
+  0%,
+  100% {
+    transform: translate3d(1.8%, 0, 0);
+  }
+  50% {
+    transform: translate3d(-1.8%, 0.8%, 0);
+  }
+}
+
+.animate-cloud-slow {
+  animation: cloud-drift-slow 24s ease-in-out infinite;
+}
+
+.animate-cloud-reverse {
+  animation: cloud-drift-reverse 29s ease-in-out infinite;
+}
+
+/* Gentle butterfly wing flutter (pure lightweight CSS!) */
+@keyframes wing-flap {
+  0%,
+  100% {
+    transform: scaleX(1) rotate(0deg);
+  }
+  50% {
+    transform: scaleX(0.32) rotate(-6deg);
+  }
+}
+
+@keyframes butterfly-glide {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(14px, -16px, 0) rotate(6deg);
+  }
+}
+
+.animate-wing-flap {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wing-flap 0.42s ease-in-out infinite;
+}
+
+.animate-butterfly-glide {
+  animation: butterfly-glide 7s ease-in-out infinite;
+}
+
+/* Smooth infinite marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Soft floating motion for airy sky glass cards */
+@keyframes gentle-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.animate-gentle-float {
+  animation: gentle-float 5.5s ease-in-out infinite;
+}
+
+/* Sparkle sweep for Maid Service card */
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  55%,
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-shimmer-sweep {
+  animation: shimmer-sweep 4.2s ease-in-out infinite;
+}
+
+/* Wi-Fi signal rings */
+@keyframes wifi-pulse {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+.animate-wifi-pulse {
+  animation: wifi-pulse 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-gentle-float,
+  .animate-shimmer-sweep,
+  .animate-wifi-pulse,
+  .animate-cloud-slow,
+  .animate-cloud-reverse,
+  .animate-wing-flap,
+  .animate-butterfly-glide {
+    animation: none;
+  }
+}
+
+/* Crisp sky-tinted scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #e9f4fc;
+}
+::-webkit-scrollbar-thumb {
+  background: #a5cbe9;
+  border-radius: 999px;
+  border: 2px solid #e9f4fc;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6ea7d6;
+}
+
+/* Utility italic serif class matching Convix's editorial serif accents */
+.font-display {
+  font-family: var(--font-instrument-serif), Georgia, serif;
 }
