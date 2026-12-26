@@ -170,7 +170,7 @@ export function AdminPanel() {
   const boysIdx = store.properties.findIndex((p) => p.id === "boys-ranibagh");
 
   return (
-    <main className="min-h-screen bg-[#F5FAFE] pt-24 pb-20">
+    <main className="min-h-screen overflow-x-clip bg-[#F5FAFE] pt-24 pb-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Header & Save Bar (static on phones so it doesn't crowd typing, sticky on tablet+) */}
         <div className="mb-6 flex flex-col gap-3 rounded-[1.5rem] border border-[#D9E8F5] bg-white/92 p-4 shadow-[0_18px_46px_-26px_rgba(24,78,132,0.28)] backdrop-blur-xl sm:sticky sm:top-[78px] sm:z-30 sm:mb-8 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:rounded-[1.75rem]">
@@ -191,8 +191,8 @@ export function AdminPanel() {
             )}
           </div>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <Button asChild size="sm" variant="outline">
+          <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
+            <Button asChild size="sm" variant="outline" className="w-full sm:w-auto">
               <Link href="/" target="_blank">
                 View Site
                 <ArrowUpRight className="size-3.5" />
@@ -204,9 +204,10 @@ export function AdminPanel() {
               variant={confirmReset ? "girls" : "outline"}
               disabled={saving}
               onClick={handleReset}
+              className="w-full sm:w-auto"
             >
               <RotateCcw className="size-3.5" />
-              {confirmReset ? "Click to Confirm Reset" : "Reset"}
+              {confirmReset ? "Confirm Reset" : "Reset"}
             </Button>
             <Button
               type="button"
@@ -214,6 +215,7 @@ export function AdminPanel() {
               variant="coral"
               disabled={saving || !dirty}
               onClick={() => void save()}
+              className="w-full sm:w-auto"
             >
               {saving ? (
                 <Loader2 className="size-3.5 animate-spin" />
@@ -225,27 +227,41 @@ export function AdminPanel() {
             <Button
               type="button"
               size="sm"
-              variant="ghost"
+              variant="outline"
               onClick={() => void logout()}
               title="Sign out"
+              className="w-full sm:w-auto sm:border-transparent sm:bg-transparent sm:shadow-none"
             >
               <LogOut className="size-4" />
+              <span className="sm:hidden">Sign Out</span>
             </Button>
           </div>
         </div>
 
-        {/* Main Editor Tabs */}
+        {/* Main Editor Tabs — clean 2x3 grid on phones, sleek pill bar on tablet+ */}
         <Tabs defaultValue="brand" className="space-y-6">
-          <div className="-mx-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
-            <TabsList className="w-max">
-              <TabsTrigger value="brand">Brand &amp; Contact</TabsTrigger>
-              <TabsTrigger value="girls">Girls PG · Rohini</TabsTrigger>
-              <TabsTrigger value="boys">Boys PG · Rani Bagh</TabsTrigger>
-              <TabsTrigger value="food">Khana &amp; Menu</TabsTrigger>
-              <TabsTrigger value="amenities">Amenities</TabsTrigger>
-              <TabsTrigger value="faqs">FAQs</TabsTrigger>
-            </TabsList>
-          </div>
+          <TabsList className="grid h-auto w-full grid-cols-2 gap-1.5 rounded-3xl p-1.5 sm:flex sm:w-fit sm:flex-wrap sm:gap-1 sm:rounded-full sm:p-1">
+            <TabsTrigger value="brand" className="px-3 py-2 text-xs sm:px-4 sm:text-sm">
+              Brand &amp; Contact
+            </TabsTrigger>
+            <TabsTrigger value="girls" className="px-3 py-2 text-xs sm:px-4 sm:text-sm">
+              <span className="sm:hidden">Girls PG</span>
+              <span className="hidden sm:inline">Girls PG · Rohini</span>
+            </TabsTrigger>
+            <TabsTrigger value="boys" className="px-3 py-2 text-xs sm:px-4 sm:text-sm">
+              <span className="sm:hidden">Boys PG</span>
+              <span className="hidden sm:inline">Boys PG · Rani Bagh</span>
+            </TabsTrigger>
+            <TabsTrigger value="food" className="px-3 py-2 text-xs sm:px-4 sm:text-sm">
+              Khana &amp; Menu
+            </TabsTrigger>
+            <TabsTrigger value="amenities" className="px-3 py-2 text-xs sm:px-4 sm:text-sm">
+              Amenities
+            </TabsTrigger>
+            <TabsTrigger value="faqs" className="px-3 py-2 text-xs sm:px-4 sm:text-sm">
+              FAQs
+            </TabsTrigger>
+          </TabsList>
 
           {/* 1. BRAND & CONTACT */}
           <TabsContent value="brand" className="space-y-6">

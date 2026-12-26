@@ -24,7 +24,7 @@ export function LocationsSection() {
   return (
     <section
       id="locations"
-      className="py-20 sm:py-28 bg-white border-t border-[#D9E8F5]"
+      className="overflow-x-clip py-20 sm:py-28 bg-white border-t border-[#D9E8F5]"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionReveal className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
@@ -67,7 +67,7 @@ export function LocationsSection() {
           transition={{ duration: 0.4, ease: EDITORIAL_EASE }}
           className="mt-10 grid gap-8 lg:grid-cols-12 items-stretch"
         >
-          <div className="lg:col-span-5 flex flex-col justify-between rounded-[2rem] border border-[#D9E8F5] bg-[#F5FAFE] p-6 sm:p-8 shadow-sm">
+          <div className="flex min-w-0 flex-col justify-between rounded-[2rem] border border-[#D9E8F5] bg-[#F5FAFE] p-5 shadow-sm sm:p-8 lg:col-span-5">
             <div>
               <div className="flex items-center justify-between gap-2">
                 <span
@@ -132,7 +132,7 @@ export function LocationsSection() {
             </Link>
           </div>
 
-          <div className="lg:col-span-7 relative min-h-[280px] overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-[#E8F3FC] shadow-sm sm:min-h-[360px] lg:min-h-[420px]">
+          <div className="relative min-h-[280px] min-w-0 overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-[#E8F3FC] shadow-sm sm:min-h-[360px] lg:col-span-7 lg:min-h-[420px]">
             <iframe
               title={`${pg.shortName} map preview`}
               src={pg.mapsEmbedUrl}

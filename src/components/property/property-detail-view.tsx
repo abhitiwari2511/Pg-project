@@ -47,7 +47,7 @@ export function PropertyDetailView({ propertyId }: { propertyId: PgId }) {
     );
 
   return (
-    <main className="min-h-screen bg-[#F5FAFE]">
+    <main className="min-h-screen w-full overflow-x-clip bg-[#F5FAFE]">
       {/* Asymmetric Split Sky Parallax Hero (distinct from homepage & no Back button) */}
       <SplitSkyHero
         accentHex={property.accentHex}
@@ -160,7 +160,7 @@ export function PropertyDetailView({ propertyId }: { propertyId: PgId }) {
       />
 
       {/* Gallery */}
-      <section id="property-gallery" className="py-16 sm:py-24">
+      <section id="property-gallery" className="overflow-x-clip py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionReveal className="mb-8 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
             <div>
@@ -189,7 +189,7 @@ export function PropertyDetailView({ propertyId }: { propertyId: PgId }) {
       </section>
 
       {/* Rooms & Pricing */}
-      <section className="py-16 sm:py-24 bg-sky-wash border-y border-[#D9E8F5]">
+      <section className="overflow-x-clip py-16 sm:py-24 bg-sky-wash border-y border-[#D9E8F5]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <SectionReveal className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
             <div>
@@ -310,7 +310,7 @@ export function PropertyDetailView({ propertyId }: { propertyId: PgId }) {
       />
 
       {/* Map + Nearby + Cross-link */}
-      <section className="py-16 sm:py-24 bg-white border-t border-[#D9E8F5]">
+      <section className="overflow-x-clip py-16 sm:py-24 bg-white border-t border-[#D9E8F5]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-8 lg:grid-cols-12 items-stretch">
             <div className="lg:col-span-5 space-y-5">

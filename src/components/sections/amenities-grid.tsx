@@ -33,7 +33,7 @@ export function AmenitiesGrid({
       : amenities.filter((item) => item.category === category);
 
   return (
-    <section id="amenities" className="py-20 sm:py-28 bg-[#F5FAFE]">
+    <section id="amenities" className="overflow-x-clip py-20 sm:py-28 bg-[#F5FAFE]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionReveal className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-xl">

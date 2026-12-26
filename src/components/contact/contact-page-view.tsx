@@ -18,7 +18,7 @@ export function ContactPageView() {
   );
 
   return (
-    <main className="min-h-screen bg-[#F5FAFE]">
+    <main className="min-h-screen w-full overflow-x-clip bg-[#F5FAFE]">
       <SplitSkyHero
         accentHex="#EE5428"
         tintGradient="linear-gradient(125deg, rgba(255,241,235,0.82) 0%, rgba(162,211,247,0.48) 52%, rgba(245,250,254,0.96) 100%)"
@@ -79,7 +79,7 @@ export function ContactPageView() {
       <section id="contact-details" className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12 items-start">
-            <div className="lg:col-span-5 space-y-4">
+            <div className="min-w-0 space-y-4 lg:col-span-5">
               <h2 className="text-xs font-semibold uppercase tracking-[0.16em] text-[#526373]">
                 Clickable Residence Locations
               </h2>
@@ -126,7 +126,7 @@ export function ContactPageView() {
               ))}
             </div>
 
-            <div className="lg:col-span-7">
+            <div className="min-w-0 lg:col-span-7">
               <VisitScheduler />
             </div>
           </div>

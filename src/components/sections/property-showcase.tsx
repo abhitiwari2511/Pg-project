@@ -59,7 +59,7 @@ export function PropertyShowcase() {
           {properties.map((pg, idx) => {
             const minRent = Math.min(...pg.rooms.map((r) => r.monthlyRent));
             return (
-              <SectionReveal key={pg.id} delay={idx * 0.12}>
+              <SectionReveal key={pg.id} delay={idx * 0.12} className="min-w-0 w-full">
                 <TiltCard3D maxTilt={4}>
                   <article className="group flex h-full flex-col overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-white shadow-[0_24px_64px_-32px_rgba(24,78,132,0.24)] transition-colors hover:border-[#9EC9EB]">
                     <Link

@@ -85,8 +85,8 @@ export function CoreBenefits() {
         {/* Bright Cloud-White Glass Bento Dashboard Grid */}
         <div className="mt-12 grid gap-6 lg:grid-cols-12">
           {/* LARGE CARD 1: KHANA (7 cols) */}
-          <SectionReveal className="lg:col-span-7">
-            <div className="h-full rounded-[2rem] border border-white/90 bg-white/92 p-6 sm:p-8 shadow-[0_24px_64px_-28px_rgba(24,78,132,0.28)] backdrop-blur-xl">
+          <SectionReveal className="min-w-0 lg:col-span-7">
+            <div className="h-full min-w-0 overflow-hidden rounded-[2rem] border border-white/90 bg-white/92 p-5 shadow-[0_24px_64px_-28px_rgba(24,78,132,0.28)] backdrop-blur-xl sm:p-8">
               <div className="flex flex-wrap items-start justify-between gap-4">
                 <div>
                   <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#EE5428]">
@@ -229,7 +229,7 @@ export function CoreBenefits() {
           </SectionReveal>
 
           {/* RIGHT STACK (5 cols): Wi-Fi, Maid, 24/7 */}
-          <div className="lg:col-span-5 flex flex-col gap-6">
+          <div className="flex min-w-0 flex-col gap-6 lg:col-span-5">
             {/* Wi-Fi Card */}
             <SectionReveal delay={0.08}>
               <div className="relative overflow-hidden rounded-[2rem] border border-white/90 bg-white/92 p-6 sm:p-7 shadow-[0_20px_54px_-26px_rgba(24,78,132,0.24)] backdrop-blur-xl">

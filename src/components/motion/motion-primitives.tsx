@@ -128,7 +128,7 @@ export function TiltCard3D({
   }
 
   return (
-    <div style={{ perspective: 1200 }} className="h-full">
+    <div style={{ perspective: 1200 }} className="h-full min-w-0 w-full">
       <motion.div
         ref={ref}
         onMouseEnter={() => setHovered(true)}

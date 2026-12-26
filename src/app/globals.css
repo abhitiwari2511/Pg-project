@@ -29,6 +29,8 @@
 html {
   background-color: #f5fafe;
   color: #0e1418;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -36,6 +38,7 @@ body {
   color: #0e1418;
   font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
   overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

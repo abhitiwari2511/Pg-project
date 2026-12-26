@@ -60,7 +60,9 @@ export default function RootLayout({
       <body className="min-h-screen bg-[#F5FAFE] text-[#0E1418] font-sans antialiased overflow-x-clip">
         <MotionProvider>
           <Navbar />
-          <div className="min-h-screen">{children}</div>
+          <div className="min-h-screen w-full max-w-full overflow-x-clip">
+            {children}
+          </div>
           <Footer />
           <FloatingConcierge />
           <Toaster

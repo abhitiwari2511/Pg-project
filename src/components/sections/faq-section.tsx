@@ -13,7 +13,7 @@ export function FaqSection() {
   const [openId, setOpenId] = useState<string | null>(faqs[0]?.id ?? null);
 
   return (
-    <section className="py-20 sm:py-28 bg-sky-wash border-t border-[#D9E8F5]">
+    <section className="overflow-x-clip py-20 sm:py-28 bg-sky-wash border-t border-[#D9E8F5]">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <SectionReveal className="text-center">
           <Badge variant="default">Good To Know</Badge>

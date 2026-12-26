@@ -153,11 +153,11 @@ export function CloudEntranceHero() {
 
   return (
     <section ref={containerRef} className="relative h-[330vh] w-full bg-[#5CA5E8]">
-      <div className="sticky top-0 h-[100svh] w-full overflow-hidden bg-sky-canvas">
+      <div className="sticky top-0 h-[100dvh] w-full overflow-hidden bg-sky-canvas">
         {/* === LAYER 0: FULL-BLEED SUNLIT SKY & CLOUDS === */}
         <motion.div
           style={{ scale: skyScale, y: skyY, opacity: skyOpacity }}
-          className="absolute inset-0 will-change-transform"
+          className="absolute -inset-y-[12%] inset-x-0 will-change-transform"
         >
           <Image
             src="/images/sky-clouds-hero.jpg"
@@ -396,10 +396,10 @@ export function CloudEntranceHero() {
         >
           <div className="grid grid-cols-2 gap-1.5 rounded-2xl border border-white/90 bg-white/84 p-2 shadow-[0_24px_60px_-24px_rgba(24,78,132,0.35)] backdrop-blur-xl sm:grid-cols-4 sm:gap-3 sm:rounded-3xl sm:p-3">
             {[
-              { icon: Utensils, label: "Khana", value: "3 Meals / Day", color: "#EE5428" },
-              { icon: Wifi, label: "High-Speed", value: "Wi-Fi Ready", color: "#1F6FD6" },
-              { icon: Sparkles, label: "Housekeeping", value: "Daily Maid", color: "#DC4C73" },
-              { icon: Clock, label: "Support", value: "24/7 Available", color: "#169C5E" },
+              { icon: Utensils, label: "Khana", value: "3 Meals/Day", color: "#EE5428" },
+              { icon: Wifi, label: "Wi-Fi", value: "High-Speed", color: "#1F6FD6" },
+              { icon: Sparkles, label: "Cleaning", value: "Daily Maid", color: "#DC4C73" },
+              { icon: Clock, label: "Support", value: "24/7 Open", color: "#169C5E" },
             ].map((stat) => (
               <div
                 key={stat.label}

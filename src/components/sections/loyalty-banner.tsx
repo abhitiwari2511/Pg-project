@@ -24,7 +24,7 @@ export function LoyaltyBanner() {
       className="relative overflow-hidden py-16 sm:py-24 bg-[#F5FAFE]"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-[2.5rem] border border-[#D9E8F5] bg-[#1F5A92] text-white shadow-[0_32px_80px_-34px_rgba(24,78,132,0.45)]">
+        <div className="relative overflow-hidden rounded-3xl border border-[#D9E8F5] bg-[#1F5A92] text-white shadow-[0_32px_80px_-34px_rgba(24,78,132,0.45)] sm:rounded-[2.5rem]">
           <motion.div
             style={{ y: imageY }}
             className="absolute -inset-y-16 inset-x-0"
@@ -39,8 +39,8 @@ export function LoyaltyBanner() {
           </motion.div>
           <div className="absolute inset-0 bg-gradient-to-r from-[#0E1E2E]/88 via-[#163654]/72 to-transparent" />
 
-          <div className="relative z-10 max-w-2xl p-8 sm:p-12 lg:p-16">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/18 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur-md">
+          <div className="relative z-10 max-w-2xl p-6 sm:p-12 lg:p-16">
+            <span className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/35 bg-white/18 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-white backdrop-blur-md sm:px-3.5 sm:text-[11px] sm:tracking-[0.14em]">
               <Sparkles className="size-3.5 text-[#FFAB8E]" />
               {perk.eyebrow}
             </span>

@@ -47,7 +47,7 @@ export function RentEstimator() {
   return (
     <section
       id="rent-finder"
-      className="relative py-20 sm:py-28 bg-sky-wash border-y border-[#D9E8F5]"
+      className="relative overflow-x-clip py-20 sm:py-28 bg-sky-wash border-y border-[#D9E8F5]"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionReveal className="max-w-2xl">
@@ -66,7 +66,7 @@ export function RentEstimator() {
 
         <SectionReveal delay={0.1} className="mt-10 grid gap-8 lg:grid-cols-12">
           {/* Controls */}
-          <div className="lg:col-span-7 space-y-6 rounded-[2rem] border border-[#D9E8F5] bg-white p-6 sm:p-8 shadow-[0_20px_54px_-28px_rgba(24,78,132,0.2)]">
+          <div className="min-w-0 space-y-6 rounded-[2rem] border border-[#D9E8F5] bg-white p-5 shadow-[0_20px_54px_-28px_rgba(24,78,132,0.2)] sm:p-8 lg:col-span-7">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#526373]">
                 1 · Choose Residence
@@ -184,8 +184,8 @@ export function RentEstimator() {
           </div>
 
           {/* Live Summary Card (Clean Sky-Obsidian Accent) */}
-          <div className="lg:col-span-5">
-            <div className="flex flex-col justify-between rounded-[2rem] bg-[#0E1418] p-6 text-white shadow-[0_30px_70px_-28px_rgba(14,20,24,0.55)] sm:p-8 lg:sticky lg:top-24">
+          <div className="min-w-0 lg:col-span-5">
+            <div className="flex flex-col justify-between rounded-[2rem] bg-[#0E1418] p-5 text-white shadow-[0_30px_70px_-28px_rgba(14,20,24,0.55)] sm:p-8 lg:sticky lg:top-24">
               <div>
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#96CCF5]">
@@ -250,14 +250,15 @@ export function RentEstimator() {
               </div>
 
               <div className="mt-6 space-y-3">
-                <Button asChild variant="coral" size="lg" className="w-full">
+                <Button asChild variant="coral" size="lg" className="w-full px-5 sm:px-7">
                   <a
                     href={waHref}
                     target="_blank"
                     rel="noreferrer"
                   >
                     <MessageCircle className="size-4" />
-                    Confirm This Quote on WhatsApp
+                    <span className="sm:hidden">Confirm Quote on WhatsApp</span>
+                    <span className="hidden sm:inline">Confirm This Quote on WhatsApp</span>
                   </a>
                 </Button>
                 <p className="text-center text-[11px] leading-relaxed text-white/55">
