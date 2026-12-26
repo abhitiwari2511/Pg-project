@@ -185,7 +185,7 @@ export function RentEstimator() {
 
           {/* Live Summary Card (Clean Sky-Obsidian Accent) */}
           <div className="lg:col-span-5">
-            <div className="sticky top-24 flex h-full flex-col justify-between rounded-[2rem] bg-[#0E1418] p-7 sm:p-8 text-white shadow-[0_30px_70px_-28px_rgba(14,20,24,0.55)]">
+            <div className="flex flex-col justify-between rounded-[2rem] bg-[#0E1418] p-6 text-white shadow-[0_30px_70px_-28px_rgba(14,20,24,0.55)] sm:p-8 lg:sticky lg:top-24">
               <div>
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#96CCF5]">
@@ -204,7 +204,7 @@ export function RentEstimator() {
                   initial={{ opacity: 0.4, y: 6 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.25 }}
-                  className="mt-4 text-5xl font-bold tracking-tight sm:text-6xl"
+                  className="mt-4 text-4xl font-bold tracking-tight sm:text-5xl xl:text-6xl"
                 >
                   {formatInr(estimate)}
                   <span className="ml-1 text-base font-normal text-white/60">

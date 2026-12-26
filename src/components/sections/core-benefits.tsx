@@ -22,7 +22,7 @@ function LiveDelhiClock() {
   const { timeStr, isDaytime } = useDelhiClock();
 
   return (
-    <div className="mt-5 flex items-center justify-between rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] px-4 py-3">
+    <div className="mt-5 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] px-4 py-3">
       <div>
         <span className="block text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1F6FD6]">
           Live Delhi Time
@@ -93,7 +93,7 @@ export function CoreBenefits() {
                     <Utensils className="size-4" />
                     Ghar Jaisa Khana · Live Kitchen
                   </span>
-                  <h3 className="mt-2 text-3xl font-bold tracking-tight text-[#0E1418] leading-tight">
+                  <h3 className="mt-2 text-2xl font-bold tracking-tight text-[#0E1418] leading-tight sm:text-3xl">
                     Just like{" "}
                     <span className="font-display italic font-normal text-[1.14em] text-[#EE5428]">
                       maa ke haath
@@ -111,12 +111,12 @@ export function CoreBenefits() {
                 onValueChange={setActiveMeal}
                 className="mt-6"
               >
-                <TabsList>
+                <TabsList className="w-full sm:w-auto">
                   {mealHighlights.map((m) => (
                     <TabsTrigger
                       key={m.id}
                       value={m.id}
-                      className="data-[state=active]:bg-[#EE5428] data-[state=active]:text-white"
+                      className="flex-1 px-2.5 text-xs data-[state=active]:bg-[#EE5428] data-[state=active]:text-white sm:flex-none sm:px-4 sm:text-sm"
                     >
                       {m.title}
                     </TabsTrigger>
@@ -247,7 +247,7 @@ export function CoreBenefits() {
                       lectures and evening downtime never drop.
                     </p>
                   </div>
-                  <div className="relative flex size-16 shrink-0 items-center justify-center">
+                  <div className="relative flex size-12 shrink-0 items-center justify-center sm:size-16">
                     <span className="animate-wifi-pulse absolute inset-0 rounded-full border-2 border-[#5CA5E8]/60" />
                     <span
                       className="animate-wifi-pulse absolute inset-0 rounded-full border-2 border-[#5CA5E8]/45"

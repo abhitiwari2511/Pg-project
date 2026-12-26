@@ -38,7 +38,7 @@ export function LocationsSection() {
             </h2>
           </div>
 
-          <div className="flex gap-2 rounded-full border border-[#D9E8F5] bg-[#EAF4FC] p-1">
+          <div className="flex w-full gap-1.5 rounded-full border border-[#D9E8F5] bg-[#EAF4FC] p-1 sm:w-auto sm:gap-2">
             {properties.map((item) => {
               const active = item.id === selectedId;
               return (
@@ -47,7 +47,7 @@ export function LocationsSection() {
                   type="button"
                   onClick={() => setSelectedId(item.id)}
                   className={cn(
-                    "rounded-full px-4 py-2 text-xs font-semibold transition cursor-pointer",
+                    "flex-1 rounded-full px-3 py-2 text-xs font-semibold transition cursor-pointer sm:flex-none sm:px-4",
                     active
                       ? "bg-[#0E1418] text-white shadow-sm"
                       : "text-[#526373] hover:text-[#0E1418]",
@@ -132,13 +132,13 @@ export function LocationsSection() {
             </Link>
           </div>
 
-          <div className="lg:col-span-7 relative min-h-[360px] overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-[#E8F3FC] shadow-sm">
+          <div className="lg:col-span-7 relative min-h-[280px] overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-[#E8F3FC] shadow-sm sm:min-h-[360px] lg:min-h-[420px]">
             <iframe
               title={`${pg.shortName} map preview`}
               src={pg.mapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="h-full min-h-[360px] w-full border-0"
+              className="h-full min-h-[280px] w-full border-0 sm:min-h-[360px] lg:min-h-[420px]"
             />
             <a
               href={pg.mapsUrl}

@@ -172,8 +172,8 @@ export function AdminPanel() {
   return (
     <main className="min-h-screen bg-[#F5FAFE] pt-24 pb-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        {/* Header & Save Bar */}
-        <div className="sticky top-[78px] z-30 mb-8 flex flex-col gap-4 rounded-[1.75rem] border border-[#D9E8F5] bg-white/92 p-4 sm:flex-row sm:items-center sm:justify-between shadow-[0_18px_46px_-26px_rgba(24,78,132,0.28)] backdrop-blur-xl">
+        {/* Header & Save Bar (static on phones so it doesn't crowd typing, sticky on tablet+) */}
+        <div className="mb-6 flex flex-col gap-3 rounded-[1.5rem] border border-[#D9E8F5] bg-white/92 p-4 shadow-[0_18px_46px_-26px_rgba(24,78,132,0.28)] backdrop-blur-xl sm:sticky sm:top-[78px] sm:z-30 sm:mb-8 sm:flex-row sm:items-center sm:justify-between sm:gap-4 sm:rounded-[1.75rem]">
           <div className="flex flex-wrap items-center gap-3">
             <h1 className="text-xl font-bold tracking-tight text-[#0E1418]">
               {store.siteConfig.brandName}{" "}
@@ -236,7 +236,7 @@ export function AdminPanel() {
 
         {/* Main Editor Tabs */}
         <Tabs defaultValue="brand" className="space-y-6">
-          <div className="overflow-x-auto pb-1">
+          <div className="-mx-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0">
             <TabsList className="w-max">
               <TabsTrigger value="brand">Brand &amp; Contact</TabsTrigger>
               <TabsTrigger value="girls">Girls PG · Rohini</TabsTrigger>
@@ -468,7 +468,7 @@ export function AdminPanel() {
               <h2 className="text-lg font-bold text-[#0E1418]">
                 Daily Meal Highlights
               </h2>
-              <div className="grid gap-4 md:grid-cols-3">
+              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {store.mealHighlights.map((meal, idx) => (
                   <div
                     key={meal.id}
@@ -551,9 +551,9 @@ export function AdminPanel() {
                 {store.weeklyMenu.map((day, idx) => (
                   <div
                     key={day.day}
-                    className="grid gap-2 rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] p-3 sm:grid-cols-12 items-center"
+                    className="grid grid-cols-1 gap-2 rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] p-3 sm:grid-cols-2 lg:grid-cols-12 items-center"
                   >
-                    <span className="font-mono text-xs font-bold text-[#0E1418] sm:col-span-1">
+                    <span className="font-mono text-xs font-bold text-[#0E1418] sm:col-span-2 lg:col-span-1">
                       {day.day}
                     </span>
                     <Input
@@ -567,7 +567,7 @@ export function AdminPanel() {
                         }))
                       }
                       placeholder="Breakfast"
-                      className="h-9 text-xs sm:col-span-4"
+                      className="h-9 text-xs lg:col-span-4"
                     />
                     <Input
                       value={day.lunch}
@@ -580,7 +580,7 @@ export function AdminPanel() {
                         }))
                       }
                       placeholder="Lunch"
-                      className="h-9 text-xs sm:col-span-3"
+                      className="h-9 text-xs lg:col-span-3"
                     />
                     <Input
                       value={day.dinner}
@@ -593,7 +593,7 @@ export function AdminPanel() {
                         }))
                       }
                       placeholder="Dinner"
-                      className="h-9 text-xs sm:col-span-4"
+                      className="h-9 text-xs sm:col-span-2 lg:col-span-4"
                     />
                   </div>
                 ))}

@@ -255,14 +255,14 @@ export function CloudEntranceHero() {
         {/* Doorstep floating caption pill while viewing the exterior */}
         <motion.div
           style={{ opacity: doorstepOpacity, y: doorstepY }}
-          className="pointer-events-none absolute inset-x-0 top-24 z-30 flex justify-center px-4"
+          className="pointer-events-none absolute inset-x-0 top-20 z-30 flex justify-center px-3 sm:top-24 sm:px-4"
         >
-          <div className="inline-flex flex-col items-center gap-2 rounded-3xl border border-white/80 bg-white/88 px-6 py-4 text-center shadow-[0_24px_56px_-22px_rgba(14,20,24,0.3)] backdrop-blur-xl">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#EE5428]">
+          <div className="inline-flex max-w-md flex-col items-center gap-1.5 rounded-3xl border border-white/80 bg-white/88 px-4 py-3 text-center shadow-[0_24px_56px_-22px_rgba(14,20,24,0.3)] backdrop-blur-xl sm:gap-2 sm:px-6 sm:py-4">
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-[#EE5428] sm:text-[11px] sm:tracking-[0.18em]">
               <span className="size-1.5 rounded-full bg-[#EE5428]" />
               Keep Scrolling To Step Inside
             </span>
-            <p className="text-xl font-bold tracking-tight text-[#0E1418] sm:text-2xl">
+            <p className="text-lg font-bold tracking-tight text-[#0E1418] sm:text-2xl">
               Come right through{" "}
               <span className="font-display italic font-normal text-[1.22em] text-[#1F6FD6]">
                 our front door.
@@ -314,18 +314,18 @@ export function CloudEntranceHero() {
             scale: heroTextScale,
             pointerEvents: heroTextPointer,
           }}
-          className="relative z-30 mx-auto flex h-full max-w-4xl flex-col items-center justify-center px-4 pb-20 pt-16 text-center"
+          className="relative z-30 mx-auto flex h-full max-w-4xl flex-col items-center justify-center px-4 pt-20 pb-48 text-center sm:pt-16 sm:pb-44 md:pb-36"
         >
-          {/* Floating white pill eyebrow (exact Convix look!) */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/90 bg-white/95 px-4 py-1.5 shadow-[0_12px_28px_-14px_rgba(24,78,132,0.38)] backdrop-blur-md">
-            <span className="size-2 rounded-full bg-[#EE5428]" />
-            <span className="text-xs font-semibold tracking-tight text-[#0E1418]">
+          {/* Floating white pill eyebrow */}
+          <div className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/90 bg-white/95 px-3.5 py-1.5 shadow-[0_12px_28px_-14px_rgba(24,78,132,0.38)] backdrop-blur-md sm:px-4">
+            <span className="size-2 shrink-0 rounded-full bg-[#EE5428]" />
+            <span className="truncate text-[11px] font-semibold tracking-tight text-[#0E1418] sm:text-xs">
               {siteConfig.brandName} · {girlsPg.area} &amp; {boysPg.area}
             </span>
           </div>
 
-          {/* Crisp sans + italic Instrument Serif headline (exact Convix typography!) */}
-          <h1 className="mt-6 text-[clamp(3rem,7.2vw,5.75rem)] font-bold leading-[0.98] tracking-[-0.04em] text-[#0E1418] drop-shadow-[0_2px_24px_rgba(255,255,255,0.55)]">
+          {/* Crisp sans + italic Instrument Serif headline */}
+          <h1 className="mt-4 text-[clamp(2.3rem,7.2vw,5.75rem)] font-bold leading-[0.98] tracking-[-0.04em] text-[#0E1418] drop-shadow-[0_2px_24px_rgba(255,255,255,0.55)] sm:mt-6">
             <RevealLine delay={0.05}>
               Your{" "}
               <span className="font-display italic font-normal text-[1.12em] tracking-[-0.01em] text-[#0E1418]">
@@ -345,7 +345,7 @@ export function CloudEntranceHero() {
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.28 }}
-            className="mt-5 max-w-lg text-[15px] font-medium leading-relaxed text-[#1A2B3A] sm:text-base drop-shadow-[0_1px_12px_rgba(255,255,255,0.75)]"
+            className="mt-3.5 max-w-md text-[13.5px] font-medium leading-relaxed text-[#1A2B3A] sm:mt-5 sm:max-w-lg sm:text-base drop-shadow-[0_1px_12px_rgba(255,255,255,0.75)]"
           >
             Bright, homely Girls PG in Rohini &amp; Boys PG in Rani Bagh —{" "}
             <em>ghar jaisa khana</em>, high-speed Wi-Fi, daily maid &amp; 24/7
@@ -357,11 +357,11 @@ export function CloudEntranceHero() {
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.4 }}
-            className="mt-8 flex flex-wrap items-center justify-center gap-3"
+            className="mt-5 flex w-full max-w-sm flex-col items-center justify-center gap-2.5 sm:mt-8 sm:w-auto sm:max-w-none sm:flex-row sm:flex-wrap sm:gap-3"
           >
             <a
               href="#our-pgs"
-              className="group inline-flex h-12 items-center gap-3 rounded-full bg-[#0E1418] pl-7 pr-2 text-sm font-semibold text-white shadow-[0_18px_36px_-14px_rgba(14,20,24,0.65)] transition hover:bg-[#1E2A33]"
+              className="group inline-flex h-11 items-center justify-center gap-2.5 rounded-full bg-[#0E1418] pl-6 pr-1.5 text-[13.5px] font-semibold text-white shadow-[0_18px_36px_-14px_rgba(14,20,24,0.65)] transition hover:bg-[#1E2A33] sm:h-12 sm:gap-3 sm:pl-7 sm:pr-2 sm:text-sm"
             >
               <span>Explore Our PGs</span>
               <span className="flex size-8 items-center justify-center rounded-full bg-white/14 transition-transform group-hover:translate-x-0.5">
@@ -369,30 +369,32 @@ export function CloudEntranceHero() {
               </span>
             </a>
 
-            <Link
-              href="/girls-pg"
-              className="inline-flex h-12 items-center gap-2 rounded-full border border-white/90 bg-white/88 px-5 text-sm font-semibold text-[#0E1418] shadow-[0_12px_28px_-14px_rgba(24,78,132,0.3)] backdrop-blur-md transition hover:bg-white"
-            >
-              <span className="size-2 rounded-full bg-[#DC4C73]" />
-              Girls PG · Rohini
-            </Link>
+            <div className="flex w-full items-center justify-center gap-2 sm:w-auto sm:gap-3">
+              <Link
+                href="/girls-pg"
+                className="inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-full border border-white/90 bg-white/88 px-3 text-xs font-semibold text-[#0E1418] shadow-[0_12px_28px_-14px_rgba(24,78,132,0.3)] backdrop-blur-md transition hover:bg-white sm:h-12 sm:flex-none sm:gap-2 sm:px-5 sm:text-sm"
+              >
+                <span className="size-2 shrink-0 rounded-full bg-[#DC4C73]" />
+                <span className="whitespace-nowrap">Girls · {girlsPg.area}</span>
+              </Link>
 
-            <Link
-              href="/boys-pg"
-              className="inline-flex h-12 items-center gap-2 rounded-full border border-white/90 bg-white/88 px-5 text-sm font-semibold text-[#0E1418] shadow-[0_12px_28px_-14px_rgba(24,78,132,0.3)] backdrop-blur-md transition hover:bg-white"
-            >
-              <span className="size-2 rounded-full bg-[#1F6FD6]" />
-              Boys PG · Rani Bagh
-            </Link>
+              <Link
+                href="/boys-pg"
+                className="inline-flex h-10 flex-1 items-center justify-center gap-1.5 rounded-full border border-white/90 bg-white/88 px-3 text-xs font-semibold text-[#0E1418] shadow-[0_12px_28px_-14px_rgba(24,78,132,0.3)] backdrop-blur-md transition hover:bg-white sm:h-12 sm:flex-none sm:gap-2 sm:px-5 sm:text-sm"
+              >
+                <span className="size-2 shrink-0 rounded-full bg-[#1F6FD6]" />
+                <span className="whitespace-nowrap">Boys · {boysPg.area}</span>
+              </Link>
+            </div>
           </motion.div>
         </motion.div>
 
-        {/* Bottom Peeking White Glass Dashboard Strip (Convix bottom preview card aesthetic!) */}
+        {/* Bottom Peeking White Glass Dashboard Strip */}
         <motion.div
           style={{ y: dockY, opacity: dockOpacity }}
-          className="pointer-events-none absolute inset-x-0 bottom-16 z-30 mx-auto max-w-4xl px-4 sm:bottom-20"
+          className="pointer-events-none absolute inset-x-0 bottom-[62px] z-30 mx-auto max-w-4xl px-3 sm:bottom-[72px] sm:px-4"
         >
-          <div className="grid grid-cols-2 gap-2.5 rounded-3xl border border-white/90 bg-white/82 p-3 shadow-[0_24px_60px_-24px_rgba(24,78,132,0.35)] backdrop-blur-xl sm:grid-cols-4 sm:gap-3">
+          <div className="grid grid-cols-2 gap-1.5 rounded-2xl border border-white/90 bg-white/84 p-2 shadow-[0_24px_60px_-24px_rgba(24,78,132,0.35)] backdrop-blur-xl sm:grid-cols-4 sm:gap-3 sm:rounded-3xl sm:p-3">
             {[
               { icon: Utensils, label: "Khana", value: "3 Meals / Day", color: "#EE5428" },
               { icon: Wifi, label: "High-Speed", value: "Wi-Fi Ready", color: "#1F6FD6" },
@@ -401,19 +403,19 @@ export function CloudEntranceHero() {
             ].map((stat) => (
               <div
                 key={stat.label}
-                className="flex items-center gap-2.5 rounded-2xl border border-[#DCEBF7] bg-white/95 px-3 py-2.5"
+                className="flex items-center gap-2 rounded-xl border border-[#DCEBF7] bg-white/95 px-2.5 py-2 sm:gap-2.5 sm:rounded-2xl sm:px-3 sm:py-2.5"
               >
                 <span
-                  className="flex size-8 shrink-0 items-center justify-center rounded-xl text-white"
+                  className="flex size-7 shrink-0 items-center justify-center rounded-lg text-white sm:size-8 sm:rounded-xl"
                   style={{ backgroundColor: stat.color }}
                 >
-                  <stat.icon className="size-4" />
+                  <stat.icon className="size-3.5 sm:size-4" />
                 </span>
                 <div className="min-w-0 text-left">
-                  <p className="text-[10px] font-medium uppercase tracking-[0.1em] text-[#526373] truncate">
+                  <p className="truncate text-[9px] font-medium uppercase tracking-[0.08em] text-[#526373] sm:text-[10px] sm:tracking-[0.1em]">
                     {stat.label}
                   </p>
-                  <p className="text-xs font-bold text-[#0E1418] truncate">
+                  <p className="truncate text-[11px] font-bold text-[#0E1418] sm:text-xs">
                     {stat.value}
                   </p>
                 </div>
@@ -429,14 +431,14 @@ export function CloudEntranceHero() {
             y: insideCardsY,
             pointerEvents: insideCardsPointer,
           }}
-          className="absolute inset-0 z-30 mx-auto flex max-w-6xl flex-col justify-center gap-6 px-4 py-20 sm:px-6 lg:px-8"
+          className="absolute inset-0 z-30 mx-auto flex w-full max-w-6xl min-w-0 flex-col justify-center gap-3.5 px-4 pt-24 pb-12 sm:gap-6 sm:px-6 sm:py-20 lg:px-8"
         >
-          <div className="mx-auto max-w-xl text-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/90 bg-white/92 px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#EE5428] shadow-sm">
-              <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
-              Welcome Inside {siteConfig.brandName}
+          <div className="mx-auto w-full max-w-xl text-center">
+            <span className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/90 bg-white/92 px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[#EE5428] shadow-sm sm:px-4 sm:text-[11px] sm:tracking-[0.16em]">
+              <span className="size-1.5 shrink-0 rounded-full bg-emerald-500 animate-pulse" />
+              <span className="truncate">Welcome Inside {siteConfig.brandName}</span>
             </span>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight text-white drop-shadow-[0_4px_24px_rgba(14,20,24,0.45)] sm:text-5xl">
+            <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white drop-shadow-[0_4px_24px_rgba(14,20,24,0.45)] sm:mt-3 sm:text-4xl lg:text-5xl">
               Step into{" "}
               <span className="font-display italic font-normal text-[1.15em]">
                 everyday comfort.
@@ -444,22 +446,22 @@ export function CloudEntranceHero() {
             </h2>
           </div>
 
-          {/* Two clickable PG Glass Cards side-by-side */}
-          <div className="mx-auto grid w-full max-w-4xl gap-4 md:grid-cols-2">
+          {/* Two clickable PG Glass Cards side-by-side on tablet+ */}
+          <div className="mx-auto grid w-full min-w-0 max-w-4xl grid-cols-1 gap-3 md:grid-cols-2 sm:gap-4">
             {[girlsPg, boysPg].map((pg) => (
               <div
                 key={pg.id}
-                className="rounded-3xl border border-white/90 bg-white/90 p-5 shadow-[0_28px_70px_-28px_rgba(14,20,24,0.42)] backdrop-blur-xl"
+                className="min-w-0 w-full overflow-hidden rounded-2xl border border-white/90 bg-white/92 p-4 shadow-[0_28px_70px_-28px_rgba(14,20,24,0.42)] backdrop-blur-xl sm:rounded-3xl sm:p-5"
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div>
+                <div className="flex min-w-0 items-start justify-between gap-2.5 sm:gap-3">
+                  <div className="min-w-0 flex-1">
                     <span
-                      className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-white"
+                      className="inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-white"
                       style={{ backgroundColor: pg.accentHex }}
                     >
                       {pg.audience}
                     </span>
-                    <h3 className="mt-2 text-2xl font-bold tracking-tight text-[#0E1418]">
+                    <h3 className="mt-1.5 truncate text-xl font-bold tracking-tight text-[#0E1418] sm:mt-2 sm:text-2xl">
                       {pg.name}{" "}
                       <span className="font-display italic font-normal text-[1.1em] text-[#526373]">
                         · {pg.area}
@@ -468,7 +470,7 @@ export function CloudEntranceHero() {
                   </div>
                   <Link
                     href={pg.path}
-                    className="inline-flex size-10 shrink-0 items-center justify-center rounded-full text-white transition hover:scale-105"
+                    className="inline-flex size-9 shrink-0 items-center justify-center rounded-full text-white transition hover:scale-105 sm:size-10"
                     style={{ backgroundColor: pg.accentHex }}
                     aria-label={`Open ${pg.shortName}`}
                   >
@@ -480,13 +482,13 @@ export function CloudEntranceHero() {
                   href={pg.mapsUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-3 flex items-center gap-2 rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] px-3.5 py-2.5 text-xs font-medium text-[#0E1418] transition hover:border-[#EE5428] hover:bg-white"
+                  className="mt-2.5 flex w-full min-w-0 items-center gap-2 overflow-hidden rounded-xl border border-[#D9E8F5] bg-[#F5FAFE] px-3 py-2 text-[11px] font-medium text-[#0E1418] transition hover:border-[#EE5428] hover:bg-white sm:mt-3 sm:rounded-2xl sm:px-3.5 sm:py-2.5 sm:text-xs"
                 >
                   <MapPin
                     className="size-3.5 shrink-0"
                     style={{ color: pg.accentHex }}
                   />
-                  <span className="truncate flex-1">{pg.addressLine}</span>
+                  <span className="min-w-0 flex-1 truncate">{pg.addressLine}</span>
                   <ArrowUpRight className="size-3.5 shrink-0 text-[#526373]" />
                 </a>
               </div>
@@ -496,24 +498,24 @@ export function CloudEntranceHero() {
           <div className="flex justify-center">
             <a
               href="#our-pgs"
-              className="group inline-flex h-11 items-center gap-2.5 rounded-full bg-[#0E1418] pl-6 pr-1.5 text-sm font-semibold text-white shadow-xl transition hover:bg-[#1E2A33]"
+              className="group inline-flex h-10 items-center gap-2 rounded-full bg-[#0E1418] pl-5 pr-1.5 text-xs font-semibold text-white shadow-xl transition hover:bg-[#1E2A33] sm:h-11 sm:gap-2.5 sm:pl-6 sm:text-sm"
             >
               <span>See Photos, Menu &amp; Rooms</span>
-              <span className="flex size-8 items-center justify-center rounded-full bg-white/15 transition-transform group-hover:translate-x-0.5">
+              <span className="flex size-7 items-center justify-center rounded-full bg-white/15 transition-transform group-hover:translate-x-0.5 sm:size-8">
                 <ChevronRight className="size-4" />
               </span>
             </a>
           </div>
         </motion.div>
 
-        {/* Centered Bottom Scroll Cue (clean, away from right floating button, no left progress bar) */}
+        {/* Centered Bottom Scroll Cue */}
         <motion.div
           style={{ opacity: scrollCueOpacity, pointerEvents: scrollCuePointer }}
-          className="absolute inset-x-0 bottom-4 z-40 flex justify-center px-4 sm:bottom-6"
+          className="absolute inset-x-0 bottom-3.5 z-40 flex justify-center px-4 sm:bottom-5"
         >
           <a
             href="#our-pgs"
-            className="inline-flex items-center gap-2 rounded-full border border-white/90 bg-white/92 px-5 py-2.5 text-xs font-semibold text-[#0E1418] shadow-[0_14px_32px_-14px_rgba(24,78,132,0.34)] backdrop-blur-md transition hover:bg-white"
+            className="inline-flex items-center gap-2 rounded-full border border-white/90 bg-white/92 px-4 py-2 text-[11px] font-semibold text-[#0E1418] shadow-[0_14px_32px_-14px_rgba(24,78,132,0.34)] backdrop-blur-md transition hover:bg-white sm:px-5 sm:py-2.5 sm:text-xs"
           >
             <span>Scroll to enter PG</span>
             <ArrowDown className="size-3.5 text-[#EE5428] animate-bounce" />

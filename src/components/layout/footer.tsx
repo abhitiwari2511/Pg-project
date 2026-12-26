@@ -31,8 +31,8 @@ export function Footer() {
       </div>
 
       <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-        <div className="rounded-[2.5rem] border border-white/80 bg-white/78 p-8 sm:p-12 shadow-[0_24px_64px_-30px_rgba(24,78,132,0.28)] backdrop-blur-xl">
-          <div className="grid gap-10 lg:grid-cols-12">
+        <div className="rounded-[2rem] border border-white/80 bg-white/78 p-6 shadow-[0_24px_64px_-30px_rgba(24,78,132,0.28)] backdrop-blur-xl sm:rounded-[2.5rem] sm:p-10 lg:p-12">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-4 space-y-4">
               <Link href="/" className="inline-block">
                 <BrandMark />

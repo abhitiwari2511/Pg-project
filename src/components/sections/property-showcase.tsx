@@ -88,20 +88,20 @@ export function PropertyShowcase() {
                         </span>
                       </div>
 
-                      <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between text-white">
-                        <div>
-                          <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-white/85">
+                      <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-2 text-white sm:bottom-5 sm:left-5 sm:right-5">
+                        <div className="min-w-0">
+                          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/85 sm:text-[11px] sm:tracking-[0.18em]">
                             0{idx + 1} · {pg.area}, Delhi
                           </p>
-                          <h3 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
+                          <h3 className="mt-0.5 text-2xl font-bold tracking-tight sm:mt-1 sm:text-3xl lg:text-4xl">
                             {pg.name}
                           </h3>
                         </div>
-                        <div className="text-right">
-                          <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-white/80">
+                        <div className="shrink-0 text-right">
+                          <p className="text-[9px] font-semibold uppercase tracking-[0.12em] text-white/80 sm:text-[10px] sm:tracking-[0.14em]">
                             Starting from*
                           </p>
-                          <p className="text-2xl font-bold tracking-tight">
+                          <p className="text-lg font-bold tracking-tight sm:text-2xl">
                             {formatInr(minRent)}
                             <span className="text-xs font-normal text-white/80">
                               /mo
@@ -143,7 +143,7 @@ export function PropertyShowcase() {
                         ))}
                       </div>
 
-                      <div className="mt-6 grid grid-cols-4 gap-2">
+                      <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4">
                         {pg.gallery.slice(1, 5).map((photo) => (
                           <Link
                             key={photo.id}

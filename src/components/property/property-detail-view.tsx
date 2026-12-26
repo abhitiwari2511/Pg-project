@@ -207,7 +207,7 @@ export function PropertyDetailView({ propertyId }: { propertyId: PgId }) {
             </p>
           </SectionReveal>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {property.rooms.map((room, i) => (
               <SectionReveal key={`${room.id}-${i}`} delay={i * 0.08}>
                 <div
@@ -326,12 +326,12 @@ export function PropertyDetailView({ propertyId }: { propertyId: PgId }) {
               <NearbyPlacesGrid places={property.nearby} showDistance />
             </div>
 
-            <div className="lg:col-span-7 relative min-h-[340px] overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-[#EAF4FC]">
+            <div className="lg:col-span-7 relative min-h-[280px] overflow-hidden rounded-[2rem] border border-[#D9E8F5] bg-[#EAF4FC] sm:min-h-[340px]">
               <iframe
                 title={`${property.shortName} Google Map`}
                 src={property.mapsEmbedUrl}
                 loading="lazy"
-                className="h-full min-h-[340px] w-full border-0"
+                className="h-full min-h-[280px] w-full border-0 sm:min-h-[340px]"
               />
               <a
                 href={property.mapsUrl}

@@ -305,8 +305,8 @@ export function PropertyEditor({
         </div>
 
         {/* Upload / Add Controls */}
-        <div className="grid gap-3 rounded-2xl border border-dashed border-[#B9D9F3] bg-[#F5FAFE] p-4 sm:grid-cols-12 items-end">
-          <div className="space-y-1 sm:col-span-3">
+        <div className="grid grid-cols-1 gap-3 rounded-2xl border border-dashed border-[#B9D9F3] bg-[#F5FAFE] p-4 md:grid-cols-2 lg:grid-cols-12 items-end">
+          <div className="space-y-1 lg:col-span-3">
             <Label>Caption / Label</Label>
             <Input
               placeholder="e.g. Balcony Room"
@@ -314,7 +314,7 @@ export function PropertyEditor({
               onChange={(e) => setNewPhotoLabel(e.target.value)}
             />
           </div>
-          <div className="space-y-1 sm:col-span-3">
+          <div className="space-y-1 lg:col-span-3">
             <Label>Category</Label>
             <select
               value={newPhotoCategory}
@@ -332,7 +332,7 @@ export function PropertyEditor({
               ))}
             </select>
           </div>
-          <div className="space-y-1 sm:col-span-4">
+          <div className="space-y-1 lg:col-span-4">
             <Label>Image URL (optional)</Label>
             <Input
               placeholder="/images/... or https://..."
@@ -340,7 +340,7 @@ export function PropertyEditor({
               onChange={(e) => setNewPhotoUrl(e.target.value)}
             />
           </div>
-          <div className="flex gap-2 sm:col-span-2">
+          <div className="flex gap-2 lg:col-span-2">
             <Button
               type="button"
               size="sm"
@@ -464,7 +464,7 @@ export function PropertyEditor({
           </Button>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {property.rooms.map((room, idx) => (
             <div
               key={`${room.id}-${idx}`}
@@ -579,7 +579,7 @@ export function PropertyEditor({
             {property.nearby.map((place, idx) => (
               <div
                 key={`${place.id}-${idx}`}
-                className="grid gap-2 rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] p-3 sm:grid-cols-12 items-center"
+                className="grid grid-cols-1 gap-2 rounded-2xl border border-[#D9E8F5] bg-[#F5FAFE] p-3 sm:grid-cols-2 lg:grid-cols-12 items-center"
               >
                 <select
                   value={place.id}
@@ -588,7 +588,7 @@ export function PropertyEditor({
                       id: e.target.value as NearbyPlace["id"],
                     })
                   }
-                  className="h-9 rounded-xl border border-[#D9E8F5] bg-white px-2 text-xs sm:col-span-2"
+                  className="h-9 rounded-xl border border-[#D9E8F5] bg-white px-2 text-xs lg:col-span-2"
                 >
                   {PLACE_TYPES.map((t) => (
                     <option key={t} value={t}>
@@ -600,30 +600,32 @@ export function PropertyEditor({
                   value={place.label}
                   onChange={(e) => updateNearby(idx, { label: e.target.value })}
                   placeholder="Label"
-                  className="h-9 text-xs sm:col-span-3"
+                  className="h-9 text-xs lg:col-span-3"
                 />
                 <Input
                   value={place.name}
                   onChange={(e) => updateNearby(idx, { name: e.target.value })}
                   placeholder="Place name"
-                  className="h-9 text-xs sm:col-span-4"
+                  className="h-9 text-xs lg:col-span-4"
                 />
-                <Input
-                  value={place.distance}
-                  onChange={(e) =>
-                    updateNearby(idx, { distance: e.target.value })
-                  }
-                  placeholder="Distance"
-                  className="h-9 text-xs sm:col-span-2"
-                />
-                <button
-                  type="button"
-                  onClick={() => removeNearby(idx)}
-                  className="inline-flex items-center justify-center rounded-full p-2 text-rose-600 hover:bg-rose-50 sm:col-span-1 cursor-pointer"
-                  aria-label="Remove landmark"
-                >
-                  <Trash2 className="size-3.5" />
-                </button>
+                <div className="flex items-center gap-2 lg:col-span-3">
+                  <Input
+                    value={place.distance}
+                    onChange={(e) =>
+                      updateNearby(idx, { distance: e.target.value })
+                    }
+                    placeholder="Distance"
+                    className="h-9 text-xs flex-1"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => removeNearby(idx)}
+                    className="inline-flex shrink-0 items-center justify-center rounded-full p-2 text-rose-600 hover:bg-rose-50 cursor-pointer"
+                    aria-label="Remove landmark"
+                  >
+                    <Trash2 className="size-3.5" />
+                  </button>
+                </div>
               </div>
             ))}
           </div>

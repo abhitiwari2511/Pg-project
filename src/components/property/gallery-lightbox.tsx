@@ -51,7 +51,7 @@ export function GalleryLightbox({
   return (
     <div>
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-1.5 sm:gap-2">
           {CATEGORIES.map((cat) => {
             const active = filter === cat;
             return (
@@ -63,7 +63,7 @@ export function GalleryLightbox({
                   setActiveIndex(null);
                 }}
                 className={cn(
-                  "rounded-full px-4 py-2 text-xs font-semibold transition cursor-pointer",
+                  "rounded-full px-3 py-1.5 text-xs font-semibold transition cursor-pointer sm:px-4 sm:py-2",
                   active
                     ? "text-white shadow-sm"
                     : "border border-[#D9E8F5] bg-white text-[#526373] hover:border-[#8ABFE8] hover:text-[#0E1418]",
@@ -164,12 +164,12 @@ export function GalleryLightbox({
                 </button>
               </div>
 
-              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-white/15 bg-black/30 shadow-2xl">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-white/15 bg-black/30 shadow-2xl sm:aspect-[16/10] sm:rounded-3xl">
                 <Image
                   src={current.src}
                   alt={current.alt}
                   fill
-                  sizes="90vw"
+                  sizes="92vw"
                   className="object-contain"
                 />
                 {visible.length > 1 && (
@@ -182,9 +182,9 @@ export function GalleryLightbox({
                         )
                       }
                       aria-label="Previous photo"
-                      className="absolute left-3 top-1/2 -translate-y-1/2 inline-flex size-11 items-center justify-center rounded-full border border-white/25 bg-white/15 text-white backdrop-blur-md transition hover:bg-[#EE5428] cursor-pointer"
+                      className="absolute left-2 top-1/2 -translate-y-1/2 inline-flex size-9 items-center justify-center rounded-full border border-white/25 bg-white/15 text-white backdrop-blur-md transition hover:bg-[#EE5428] cursor-pointer sm:left-3 sm:size-11"
                     >
-                      <ChevronLeft className="size-5" />
+                      <ChevronLeft className="size-4 sm:size-5" />
                     </button>
                     <button
                       type="button"
@@ -192,9 +192,9 @@ export function GalleryLightbox({
                         setActiveIndex((activeIndex + 1) % visible.length)
                       }
                       aria-label="Next photo"
-                      className="absolute right-3 top-1/2 -translate-y-1/2 inline-flex size-11 items-center justify-center rounded-full border border-white/25 bg-white/15 text-white backdrop-blur-md transition hover:bg-[#EE5428] cursor-pointer"
+                      className="absolute right-2 top-1/2 -translate-y-1/2 inline-flex size-9 items-center justify-center rounded-full border border-white/25 bg-white/15 text-white backdrop-blur-md transition hover:bg-[#EE5428] cursor-pointer sm:right-3 sm:size-11"
                     >
-                      <ChevronRight className="size-5" />
+                      <ChevronRight className="size-4 sm:size-5" />
                     </button>
                   </>
                 )}

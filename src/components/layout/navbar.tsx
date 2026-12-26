@@ -54,7 +54,7 @@ export function Navbar() {
           <BrandMark />
         </Link>
 
-        <div className="hidden md:flex items-center gap-1 lg:gap-2">
+        <div className="hidden md:flex items-center gap-0.5 lg:gap-2">
           {NAV_LINKS.map((item) => {
             const active =
               item.href === "/"
@@ -66,7 +66,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[13.5px] font-medium transition-colors whitespace-nowrap",
+                  "inline-flex items-center gap-1.5 rounded-full px-2.5 py-1.5 text-[12.5px] font-medium transition-colors whitespace-nowrap lg:px-3.5 lg:text-[13.5px]",
                   active
                     ? "text-[#0E1418] font-semibold"
                     : "text-[#526373] hover:text-[#EE5428]",
@@ -104,11 +104,12 @@ export function Navbar() {
           </a>
           <Link
             href="/contact"
-            className="group inline-flex h-10 items-center gap-2.5 rounded-full bg-[#EE5428] pl-5 pr-1.5 text-[13.5px] font-semibold text-white shadow-[0_10px_24px_-10px_rgba(238,84,40,0.65)] transition hover:bg-[#D6441B]"
+            className="group inline-flex h-9 items-center gap-2 rounded-full bg-[#EE5428] pl-4 pr-1.5 text-[12.5px] font-semibold text-white shadow-[0_10px_24px_-10px_rgba(238,84,40,0.65)] transition hover:bg-[#D6441B] lg:h-10 lg:gap-2.5 lg:pl-5 lg:text-[13.5px]"
           >
-            <span>Enquire Now</span>
-            <span className="flex size-7 items-center justify-center rounded-full bg-white/22 transition-transform group-hover:translate-x-0.5">
-              <ChevronRight className="size-4" />
+            <span className="lg:hidden">Enquire</span>
+            <span className="hidden lg:inline">Enquire Now</span>
+            <span className="flex size-6 items-center justify-center rounded-full bg-white/22 transition-transform group-hover:translate-x-0.5 lg:size-7">
+              <ChevronRight className="size-3.5 lg:size-4" />
             </span>
           </Link>
         </div>
@@ -133,7 +134,7 @@ export function Navbar() {
               </p>
 
               <div className="mt-8 flex flex-col gap-2">
-                {NAV_LINKS.map((item) => {
+                {NAV_LINKS.map((item, idx) => {
                   const active =
                     item.href === "/"
                       ? pathname === "/"
@@ -144,8 +145,9 @@ export function Navbar() {
                     <SheetClose asChild key={item.href}>
                       <Link
                         href={item.href}
+                        style={{ animationDelay: `${80 + idx * 45}ms` }}
                         className={cn(
-                          "flex items-center justify-between rounded-2xl border px-4 py-3.5 transition",
+                          "sheet-item-animate flex items-center justify-between rounded-2xl border px-4 py-3.5 transition",
                           active
                             ? "border-[#0E1418] bg-[#0E1418] text-white"
                             : "border-[#D9E8F5] bg-white text-[#0E1418] hover:border-[#8ABFE8]",
@@ -217,7 +219,7 @@ export function Navbar() {
         </div>
       </nav>
 
-      <div className="mx-auto mt-1.5 max-w-xs overflow-hidden rounded-full bg-white/40 backdrop-blur-sm">
+      <div className="mx-auto mt-1.5 max-w-[180px] overflow-hidden rounded-full bg-white/40 backdrop-blur-sm sm:max-w-xs">
         <ScrollProgressBar className="opacity-85" />
       </div>
     </header>

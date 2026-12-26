@@ -49,7 +49,7 @@ export function SplitSkyHero({
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden border-b border-[#D9E8F5] pt-28 pb-16 sm:pt-32 sm:pb-24"
+      className="relative overflow-hidden border-b border-[#D9E8F5] pt-24 pb-12 sm:pt-32 sm:pb-20 lg:pb-24"
     >
       {/* Parallax Sky / Residence Atmosphere */}
       <motion.div
@@ -83,11 +83,11 @@ export function SplitSkyHero({
 
       {/* Asymmetric Left/Right Split Content (no Back button!) */}
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-10">
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-center gap-2">{badge}</div>
 
-            <h1 className="mt-5 text-[clamp(2.65rem,5.6vw,4.55rem)] font-bold leading-[0.98] tracking-[-0.04em] text-[#0E1418] drop-shadow-[0_2px_20px_rgba(255,255,255,0.65)]">
+            <h1 className="mt-4 text-[clamp(2.25rem,5.4vw,4.55rem)] font-bold leading-[0.98] tracking-[-0.04em] text-[#0E1418] drop-shadow-[0_2px_20px_rgba(255,255,255,0.65)] sm:mt-5">
               <RevealLine delay={0.04}>{titleTop}</RevealLine>
               <RevealLine delay={0.12}>
                 <span
